@@ -31,4 +31,5 @@ Algoritma Pengelolaan Stok Gudang
 12. Selesai
 
 Flowchart
+
 <img width="418" height="1306" alt="image" src="https://github.com/user-attachments/assets/6d88f39d-16f8-40f3-8f5b-74053c44fe81" />
