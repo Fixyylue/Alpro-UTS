@@ -8,12 +8,12 @@ Algoritma Pengelolaan Stok Gudang
 1. Mulai
 2. Masukan jumlah barang
 3. Inisialisasi variabel
-   Jumlah Habis = 0
-   Jumlah Kritis = 0
-   Jumlah Aman = 0
-   Jumlah Berlebih = 0
-   Jumlah Pesan = 0
-   i = 1
+   - Jumlah Habis = 0
+   - Jumlah Kritis = 0
+   - Jumlah Aman = 0
+   - Jumlah Berlebih = 0
+   - Jumlah Pesan = 0
+   - i = 1
 4. periksa apakah i ≤ n
 5. Jika Ya, input data barang berupa kode, nama, stok awal, barang masuk, barang keluar, stok minimum, dan stok maksimum
 6. Hitung stok akhir
